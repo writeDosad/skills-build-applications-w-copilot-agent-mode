@@ -26,6 +26,8 @@ if codespace_name:
 else:
     base_url = "http://localhost:8000"
 
+# Note: base_url is for documentation/reference only. Do not hardcode in routing.
+
 router = routers.DefaultRouter()
 router.register(r'users', UserViewSet, basename='user')
 router.register(r'teams', TeamViewSet, basename='team')
